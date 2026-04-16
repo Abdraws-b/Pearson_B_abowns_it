@@ -1,0 +1,1979 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Hub</title>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="/style.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+    <!-- famous hero section -->
+
+    <section id="home">
+        <div class="hero_container">
+
+            <div class="nav_hold">
+                <nav>
+                    <h2 class="com-logo"> <a href="#"><span class='special-logo'>Heritage</span>_Hub.</a> </h2>
+                    <span class="adinkra">🇬🇭</span>
+
+                    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                    <label for="menu-toggle" class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </label>
+
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#heritageSection">Atlas</a></li>
+                        <li><a href="#our_herit">Cultural Mosaic</a></li>
+                        <li><a href="#national-heritage-editorial">Documentation</a></li>
+                        <li><a href="#exclusive-gallery-area">Gallery</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+
+
+            <div class="hero_flex_container">
+
+                <div class="hero_texts_contents">
+                    <h5></h5>
+                    <h1>The Heritage Hub</h1>
+                    <p>A premium digital archive of Ghana's most profound landmarks, living cultures, and the traditions
+                        that have shaped a nation across millennia.</p>
+
+                    <button class="hero_btn"><a href="#heritage-contact-node">Join Us</a></button>
+
+                    <button class="hero_btn2"><a href="#heritageSection">Explore
+                            Atlas</a></button>
+                </div>
+
+                <div class="side_image">
+                    <img src="/images/kente2-removebg-preview.png" alt="kente" width="100%" loading="lazy">
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <div class="hero_buttom_design"></div>
+
+
+
+    <!-- 2part of hero home section -->
+    <section id="grand_cont">
+
+        <section class="big-six-master-container">
+
+            <div class="header-title-band">
+                <h2>The Big Six as the symbol of Patriotism</h2>
+                <p>A legacy worth celebrating</p>
+            </div>
+
+            <div class="main-content-flex">
+                <div class="image-box">
+                    <img src="/images/The bigsix.jpg" alt="Big Six of Ghana" loading="lazy">
+                </div>
+
+                <div class="text-box" id="animatedText">
+                    <p>
+                        The <span class="highlight-text">Big Six</span> are the six influential leaders of the
+                        United
+                        Gold Coast Convention (UGCC), the leading political party in the British colony of the Gold
+                        Coast.
+                        They are considered the founding fathers of modern Ghana, as their activism directly paved the
+                        way
+                        for independence in 1957.
+                    </p>
+                    <p>
+                        We cannot talk about patriotism without referencing the Big Six. They are the real definition of
+                        patriotism as they gave their all for the betterment of the country we are currently proud of.
+                        They
+                        have left a legacy which is worth celebrating and must be preserved at the cost of all the
+                        citizens
+                        of our nation <span class="highlight-text">GHANA</span>. This can be achieved when we all come
+                        together and make all elements that make up the country our topmost priority and protect them at
+                        all
+                        times.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </section>
+
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+    <!-- legendary profile  -->
+
+    <section id="big-six-profiles" class="leg-section-wrap">
+        <div class="leg-container">
+            <header class="leg-header">
+                <h2 class="leg-headline">The Legendary Profile</h2>
+                <p class="leg-sub-headline">Architects of Liberty: Honouring the visionaries who paved the way to
+                    Ghana's Sovereignty.</p>
+                <div class="leg-accent-line"></div>
+            </header>
+
+            <div class="leg-grid">
+                <div class="leg-card">
+                    <div class="leg-card-img"><img
+                            src="https://c.files.bbci.co.uk/1676E/production/_120641029_e327e089-96d6-4a5d-8423-61ebc755817d.jpg"
+                            alt="Dr. Kwame Nkrumah" loading="lazy"></div>
+                    <div class="leg-card-content">
+                        <h3>Dr. Kwame Nkrumah</h3>
+                        <p class="leg-meta"><strong>Birth:</strong> Nkroful, Western Region</p>
+                        <p class="leg-meta"><strong>Role:</strong> First President of Ghana</p>
+                        <button class="leg-read-btn" onclick="openLegModal('nkrumah')">Read Biography</button>
+                    </div>
+                </div>
+
+                <div class="leg-card">
+                    <div class="leg-card-img"><img
+                            src="https://upload.wikimedia.org/wikipedia/en/8/8e/J._B._Danquah%2C_Ghanaian_politician.jpg"
+                            alt="Dr. J.B. Danquah" loading="lazy"></div>
+                    <div class="leg-card-content">
+                        <h3>Dr. J.B. Danquah</h3>
+                        <p class="leg-meta"><strong>Birth:</strong> Bepong-Kwahu</p>
+                        <p class="leg-meta"><strong>Role:</strong> Founder of the UGCC</p>
+                        <button class="leg-read-btn" onclick="openLegModal('danquah')">Read Biography</button>
+                    </div>
+                </div>
+
+                <div class="leg-card">
+                    <div class="leg-card-img"><img
+                            src="https://upload.wikimedia.org/wikipedia/en/9/90/Emmanuel_Obetsebi-Lamptey.jpg"
+                            alt="Emmanuel Obetsebi-Lamptey" loading="lazy"></div>
+                    <div class="leg-card-content">
+                        <h3>E. Obetsebi-Lamptey</h3>
+                        <p class="leg-meta"><strong>Birth:</strong> Ode, Greater Accra</p>
+                        <p class="leg-meta"><strong>Role:</strong> "Liberty Lamptey" / UGCC Founder</p>
+                        <button class="leg-read-btn" onclick="openLegModal('obetsebi')">Read Biography</button>
+                    </div>
+                </div>
+
+                <div class="leg-card">
+                    <div class="leg-card-img"><img src="https://upload.wikimedia.org/wikipedia/en/3/34/Akufo_Addo.jpg"
+                            alt="Edward Akufo-Addo" loading="lazy"></div>
+                    <div class="leg-card-content">
+                        <h3>Edward Akufo-Addo</h3>
+                        <p class="leg-meta"><strong>Birth:</strong> Akropong-Akuapem</p>
+                        <p class="leg-meta"><strong>Role:</strong> Chief Justice & 2nd Republic President</p>
+                        <button class="leg-read-btn" onclick="openLegModal('akufo-addo')">Read Biography</button>
+                    </div>
+                </div>
+
+                <div class="leg-card">
+                    <div class="leg-card-img"><img
+                            src="https://upload.wikimedia.org/wikipedia/en/4/41/Ebenezer_Ako-Adjei.png"
+                            alt="Dr. Ebenezer Ako-Adjei" loading="lazy"></div>
+                    <div class="leg-card-content">
+                        <h3>Dr. Ebenezer Ako-Adjei</h3>
+                        <p class="leg-meta"><strong>Birth:</strong> Adjeikrom, Akyem Abuakwa</p>
+                        <p class="leg-meta"><strong>Role:</strong> Foreign Minister & Diplomat</p>
+                        <button class="leg-read-btn" onclick="openLegModal('ako-adjei')">Read Biography</button>
+                    </div>
+                </div>
+
+                <div class="leg-card">
+                    <div class="leg-card-img"><img
+                            src="https://alchetron.com/cdn/william-ofori-atta-90cf47b6-8059-4695-9f4d-20132f268e1-resize-750.jpg"
+                            alt="William Ofori-Atta" loading="lazy"></div>
+                    <div class="leg-card-content">
+                        <h3>William Ofori-Atta</h3>
+                        <p class="leg-meta"><strong>Birth:</strong> Kyebi, Eastern Region</p>
+                        <p class="leg-meta"><strong>Role:</strong> "Paa Willie" / Education Minister</p>
+                        <button class="leg-read-btn" onclick="openLegModal('ofori-atta')">Read Biography</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="leg-history-modal" class="leg-modal-overlay">
+        <div class="leg-modal-card">
+            <span class="leg-modal-close" onclick="closeLegModal()">&times;</span>
+            <div id="leg-modal-body" class="leg-modal-body">
+            </div>
+        </div>
+    </div>
+
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+
+
+    <!-- 3part of hero home section -->
+    <section class="main_pledge_container">
+
+        <section class="pledge-section-container">
+
+            <div class="top-quote-text">
+                "Patriotism is more than a feeling of pride; it is a consistent set of actions that ensures the
+                stability and growth of our society. When we fulfill our civic duties, we aren't just following rules—we
+                are laying the bricks for a stronger nation."
+            </div>
+
+            <div class="patriotism-info-card" id="scrollTargetCard">
+                <h2 class="desire_ayira">The Importance of Patriotism on Building Our Country</h2>
+
+                <div class="card-detail-item">
+                    <strong>Social Cohesion:</strong>
+                    <p>When we act with patriotism, we bridge tribal and political divides, creating a unified identity
+                        that can withstand external challenges.Patriotism acts as a common language that transcends
+                        ethnic or regional differences. By prioritizing the "Ghanaian First" identity, citizens move
+                        away from nepotism and toward meritocracy, which is essential for a fair government.</p>
+                </div>
+
+                <div class="card-detail-item">
+                    <strong>Global Reputation:</strong>
+                    <p>A disciplined and patriotic population attracts investment and respect on the global stage,
+                        positioning the nation as a leader in innovation and culture.Global investors look for stability
+                        and discipline. A patriotic population that respects the rule of law and displays a strong work
+                        ethic reduces "country risk," making Ghana a preferred destination for Foreign Direct Investment
+                        (FDI).</p>
+                </div>
+
+                <div class="card-detail-item">
+                    <strong>Sustainable Growth:</strong>
+                    <p>Responsible citizenship ensures that resources are managed well, providing a better future for
+                        the next generation.This involves a commitment to protecting the environment (e.g., fighting
+                        Galamsey or illegal mining) and preserving natural resources for future generations. It's the
+                        understanding that the land is not a gift from our ancestors, but a loan from our children.</p>
+                </div>
+            </div>
+
+            <div class="pledge-footer-area">
+                <h3>Let's Take the National Pledge Together</h3>
+                <div class="national-pledge-text">
+                    "I promise on my honour to be faithful and loyal to Ghana my Motherland.
+                    I pledge myself to the service of Ghana, with all my strength and with all my heart.
+                    I promise to hold in high esteem our heritage, won for us through the blood and toil of our fathers;
+                    and I pledge myself in all things to uphold and defend the good name of Ghana.
+                    So help me God."
+                </div>
+            </div>
+
+        </section>
+
+    </section>
+
+
+
+
+    <!-- heritage section -->
+
+    <section class="heritage-section" id="heritageSection">
+        <div class="section-header">
+            <h1>Akwaaba to the land of <span class="gold_select">Gold</span></h1>
+            <p>Explore the rhythmic pulse of Ghana's heritage and landmarks through motion and sound.</p>
+        </div>
+
+        <div class="main-container">
+            <div class="intro-text">
+                <p>
+                    Ghana's major landmarks are more than just tourist attractions; they are the "physical archives" of
+                    the nation. They preserve heritage by acting as silent witnesses to the three core chapters of
+                    Ghana's story: <strong>The Pre-Colonial Kingdoms,</strong> <strong>The Colonial Struggle,</strong>
+                    and <strong>The Triumph of Independence.</strong>
+                </p>
+                <p>
+                    The Pre-Colonial Kingdoms (The Foundation)
+                    This pillar covers the time before Europeans arrived. It is about the sovereignty and sophistication
+                    of indigenous African states.
+
+                    What it means: It highlights that Ghana was not a "blank space" before colonization. It was a land
+                    of powerful empires like the Asante, Dagbon, and Akwamu, with organized laws, advanced trade routes,
+                    and world-class craftsmanship (like Kente and gold-smithing).
+                </p>
+                <p>
+                    Chieftaincy: The traditional leadership system remains a vital part of heritage, acting as a
+                    custodian
+                    of land, customs, and local history alongside the modern democratic government.
+                <p>
+
+                </p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="landmark-card"
+                    onclick="showHistory('Adomi Bridge', 'Opened in 1957, this crescent-shaped latticed steel arch is Ghana longest suspension bridge. It spans the Volta River at Atimpoku, serving as a vital link between the Eastern and Volta regions.The Adomi Bridge is a masterpiece of post-independence engineering that serves as a physical bridge between Ghana’s colonial past and its modern aspirations. It is not just a transport link; it is a celebrated National Landmark that appears on Ghanaian currency and stamps, symbolizing unity and progress.The Adomi Bridge stands as a magnificent testament to Ghana’s transition from a colonial territory to a visionary independent nation. Located at Atimpoku, this 334-meter steel arch bridge was born out of a desperate need to replace the inefficient ferry system at Senchi, which often delayed travelers for days.')">
+                    <img src="/images/the bridge.jpg" alt="Adomi Bridge" loading="lazy">
+                    <div class="card-info">
+                        <h3>Adomi Bridge</h3>
+                        <div class="btn-label">Learn More</div>
+                    </div>
+                </div>
+
+                <div class="landmark-card"
+                    onclick="showHistory('Cape Coast Castle', 'A UNESCO World Heritage site, this castle served as a central hub for the Atlantic slave trade. Its stark white walls contrast with dark dungeons, housing the haunting Door of No Return.The castle’s history is a study in harrowing contrasts. Its stark white walls, designed to project imperial power and beauty, hide a subterranean network of dark, unventilated dungeons. At its peak, these cells held up to 1,500 enslaved men and women at a time in horrific conditions, waiting for months to be shipped across the Atlantic. The most poignant feature of the castle is -the Door of No Return-, a narrow portal through which millions passed, leaving their homeland forever.')">
+                    <img src="/images/elmina 2.jpg" alt="Cape Coast Castle" loading="lazy">
+                    <div class="card-info">
+                        <h3>Cape Coast Castle</h3>
+                        <div class="btn-label">Learn More</div>
+                    </div>
+                </div>
+
+                <div class="landmark-card"
+                    onclick="showHistory('Larabanga Mosque', 'Founded in 1421, this is Ghana oldest mosque. Built in the Sudanic-Sahelian style using mud and sticks, it is a masterpiece of indigenous architecture and a spiritual beacon.A masterpiece of Sudano-Sahelian architecture, it was constructed using earth, reeds, and horizontal timber struts that act as permanent scaffolding for maintenance. Known as the Mecca of West Africa, its preservation is a patriotic communal effort, requiring traditional plastering skills passed down through generations. By safeguarding this site, Ghana honors its pre-colonial heritage of Islamic scholarship and trans-Saharan trade, proving that indigenous engineering and spiritual devotion have anchored the nation’s identity for over six centuries.')">
+                    <img src="/images/larabanga.jpg" alt="Larabanga Mosque" loading="lazy">
+                    <div class="card-info">
+                        <h3>Larabanga Mosque</h3>
+                        <div class="btn-label">Learn More</div>
+                    </div>
+                </div>
+
+                <div class="landmark-card"
+                    onclick="showHistory('Nzulezu Silt Village', 'Built entirely on stilts over Lake Tadane, this 400-year-old settlement reflects unique human adaptation. Nzulezu, meaning surface of water in the Nzema language, is a 400-year-old settlement built entirely on stilts over Lake Tadane.Preserving Nzulezu is a critical patriotic duty, as it represents a rare form of Sustainable Living that has survived for centuries without modern technology. As a UNESCO World Heritage candidate, it serves as a bridge to Ghana’s pre-colonial past, demonstrating the lengths to which our ancestors went to secure peace and autonomy. Today, it remains a symbol of cultural resilience, attracting global attention to the sophisticated social structures and environmental wisdom of Ghana’s coastal savanna.')">
+                    <img src="/images/nzulezu.jpg" alt="Nzulezu Village" loading="lazy">
+                    <div class="card-info">
+                        <h3>Nzulezu Silt Village</h3>
+                        <div class="btn-label">Learn More</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="heritageModal" class="modal-overlay">
+            <div class="modal-glass-card">
+                <span class="heritage-close-btn" onclick="closeHeritageModal()">&times;</span>
+
+                <div class="modal-header">
+                    <h2 id="heritageModalTitle">Landmark</h2>
+                    <div class="gold-divider"></div>
+                </div>
+
+                <div class="modal-scroll-viewport">
+                    <p id="heritageModalBody">Details...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+
+
+    <!-- home page sub contents video section -->
+    <section class="home_sub">
+
+        <div class="container">
+
+            <video autoplay loop muted playsinline preload="metadata" class="background-clip">
+                <source
+                    src="/videos/YTDown.com_YouTube_Cape-Coast-Castle-Ghana-4K-Drone-Video-F_Media_ci4NK0cHJAY_001_1080p (online-video-cutter.com) (1).mp4"
+                    type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-overlay"></div>
+
+
+    </section>
+
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+    <!-- map for landmarks section intergration -->
+    <section id="landmark-map-section">
+        <div class="map-header-container glass-core">
+            <span class="header-tag">heritage explorer</span>
+            <h2 class="gallery-title">Ghana <span>Landmark</span> Map</h2>
+            <p class="gallery-subtitle">An interactive journey through our historical geography.</p>
+        </div>
+
+        <div id="map"></div>
+    </section>
+
+    <div id="infoModal" class="modal-overlay">
+        <div class="modal-content glass-core">
+            <h2 id="modalTitle" style="color: #f39c12; margin-bottom: 15px;"></h2>
+            <p id="modalBody" style="margin-bottom: 25px; line-height: 1.6;"></p>
+            <button onclick="window.closeModal()" class="popup-btn" style="width: auto; padding: 10px 30px;">Close
+                Discovery</button>
+        </div>
+    </div>
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+
+    <!-- tapestry section html -->
+
+    <section id="our_herit">
+
+        <section class="cultural-tapestry-section">
+
+
+
+            <div class="tapestry-intro">
+                <h1>Tapestry of Cultural Heritage</h1>
+                <p>Our Cultural Heritage is the "DNA" of the Country—it's everything that makes us unique and tells the
+                    story of where we came from. We must preserve these Heritages at all cost. Lets dive in and explore
+                    the
+                    beautiful Heritage of our Country.Click on the image cards to get more insights</p>
+            </div>
+
+
+            <div class="culture-row reverse" id="row2">
+                <div class="culture-image-card" onclick="openVideo('EsCJv5wAwFY')">
+                    <img src="/images/north2.jpg" alt="Northern Ghana" loading="lazy">
+                    <div class="play-overlay">
+                        <div class="play-btn">▶</div>
+                    </div>
+                </div>
+                <div class="culture-text">
+                    <h2>The People of Northern Ghana</h2>
+                    <p>The People of Northern Ghana,
+                        Representing a blend of ancient savanna kingdoms and Islamic scholarship, the Dagomba, for
+                        instance, have a history dating back over a thousand years. They are famous for the Damba
+                        Festival, featuring breathtaking horse-riding displays and traditional drumming. Their visual
+                        identity is defined by the Fugu (Smock), a handwoven garment that signifies rank and dignity.
+                        In the 13th century, Naa Gbewaa established the Kingdom of Dagbon at Pusiga. After his death,
+                        his children migrated to form the different kingdoms we see today.
+                        The Dagomba (Dagbon): Centered in Yendi, this is one of the oldest and most organized
+                        traditional states in West Africa. Their history is preserved not in books, but in the "Drum
+                        Histories" (Lunas), where professional drummers recite the names and deeds of every King (Ya
+                        Naa) dating back centuries.
+                        The Gonja Kingdom: Founded by Sumaila Ndewura Jakpa, a warrior from the Mande empire. They were
+                        famous for their cavalry (soldiers on horseback) and their role in protecting trade routes.
+                        The Fugu (or Batakari) is the ultimate symbol of Northern identity and a masterpiece of Ghanaian
+                        textile art.
+                    </p>
+                </div>
+            </div>
+
+
+
+
+            <div class="culture-row reverse" id="row3">
+                <div class="culture-image-card" onclick="openVideo('MNA0CLY97RE')">
+                    <img src="/images/togbi.jpg" alt="Ewe Heritage" loading="lazy">
+                    <div class="play-overlay">
+                        <div class="play-btn">▶</div>
+                    </div>
+                </div>
+                <div class="culture-text">
+                    <h2>The Ewe Heritage</h2>
+                    <p>
+                        Originating from Ketu in modern-day Benin and migrating to the Volta Region, the Ewe people are
+                        world-renowned for their complex polyrhythmic music and expressive dance forms like the Agbadza.
+                        They are masters of bead-making and Kente weaving (specifically the Agbozume style), maintaining
+                        a culture that deeply values community wisdom.
+                        They were ruled by Togbe Agorkoli, who treated the Ewes harshly. He ordered them to build a
+                        massive wall around the city using mud mixed with thorns and broken glass to punish them.
+                        To escape, the Ewe women devised a plan to pour wastewater on one spot of the wall every day to
+                        soften it. On a night of drumming and dancing (to drown out the noise), the people pushed down
+                        the softened wall and escaped backward to confuse their pursuers, eventually settling in the
+                        Volta Region.
+                        This escape is celebrated every year during the Hogbetsotso Festival, where the "backward walk"
+                        is re-enacted.
+                    </p>
+                </div>
+            </div>
+
+            <div class="culture-row" id="row1">
+
+                <div class="culture-image-card" onclick="openVideo('esMSfUMzDpA')">
+                    <img src="/images/asantehene.jpg" alt="Asante Culture" loading="lazy">
+                    <div class="play-overlay">
+                        <div class="play-btn">▶</div>
+                    </div>
+                </div>
+
+                <div class="culture-text">
+                    <h2>The Asante Empire</h2>
+                    <p>Established in the late 17th century by Osei Tutu I, the Asante Empire is one of Africa's most
+                        powerful and culturally influential kingdoms. Central to their identity is the Golden Stool
+                        (Sika Dwa Kofi), believed to have descended from heaven to house the soul of the nation.
+                        Renowned for
+                        their intricate gold craftsmanship and Kente cloth, they follow a matrilineal system of
+                        inheritance.
+                        According to heritage, Okomfo Anokye commanded the Golden Stool to descend from the heavens into
+                        the lap of Osei Tutu I.
+                        Unlike a physical throne, the Stool is never sat upon. It is believed to contain the Sunsum
+                        (soul) of the entire Asante people. Its protection is the ultimate patriotic duty; in 1900, Nana
+                        Yaa Asantewaa led a war specifically to prevent the British from seizing it, cementing her role
+                        as a symbol of female leadership and resistance.
+                        The Asante are famous for their Matrilineal (Abusua) system, where inheritance and royal
+                        succession are traced through the mother’s line.
+                        The Asantehemaa (Queen Mother): She is the most powerful female figure, responsible for
+                        nominating the next King (Asantehene). This reflects the heritage of gender balance in
+                        traditional govern
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="culture-row reverse" id="row4">
+                <div class="culture-image-card" onclick="openVideo('Vom-6Rh8jt8')">
+                    <img src="/images/Ga_culture.jpg" alt="Ga Culture" loading="lazy">
+                    <div class="play-overlay">
+                        <div class="play-btn">▶</div>
+                    </div>
+                </div>
+                <div class="culture-text">
+                    <h2>The Ga People</h2>
+                    <p>The indigenous inhabitants of Accra, having migrated from the east to settle along the coast in
+                        the 16th century. Their identity is best captured by the Homowo Festival, which literally means
+                        "hooting at hunger." Famous for their oral traditions and vibrant coastal fishing culture, they
+                        are also known for "fantasy coffins" that celebrate a person's life and profession.
+                        Most oral traditions agree the Ga-Dangme people migrated from the East. Some accounts trace them
+                        back to Benin City (Nigeria), others to Aneho (Togo), and some even further back to ancient
+                        Egypt or Israel.
+                        They are believed to have crossed the Volta River and settled in the Accra Plains in separate
+                        parties (Ga Mashie, Ga Wo, Ga Boni).
+                        Upon arrival, they met and absorbed the Kpeshi (aboriginal Guan-speaking people) who were
+                        already living in scattered farmsteads across the plains.
+                        Historically, the Ga were ruled by priests known as Wulomoi. They were the spiritual and
+                        political leaders before the concept of "Chieftaincy" was fully adopted from neighboring groups.
+                        Unlike many other Ghanaian groups, the Ga practice a unique system. Male public offices and
+                        property are inherited patrilineally (father's side), while certain female offices and property
+                        are inherited matrilineally (mother's side).
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="culture-row" id="row5">
+                <div class="culture-image-card" onclick="openVideo('3LVt1jesMFE')">
+                    <img src="https://ghanaculture.gov.gh/wp-content/uploads/2025/03/central4.jpg" alt="Fante Culture"
+                        loading="lazy">
+                    <div class="play-overlay">
+                        <div class="play-btn">▶</div>
+                    </div>
+                </div>
+                <div class="culture-text">
+                    <h2>The Fante People</h2>
+                    <p>The Fante people inhabit the central coastal belt and have been the primary gatekeepers of trade
+                        in Ghana for centuries. They are uniquely organized into Asafo Companies,that is traditional
+                        military units that now serve as social and political organizations. These companies are famous
+                        for their Posuban Shrines and vibrant flags (Mfrankaa), which use appliqué art to tell stories
+                        of bravery and defiance. The Fante culture is a colorful fusion of coastal resilience and
+                        sophisticated dual-lineage systems, celebrated through the Aboakyere and Oguaa Fetu Afahye
+                        festivals, which hoot at hunger and honor their ancestors.
+                        Legend says the migration was led by three great priests and leaders: Oson, Odupong, and
+                        Obnumankoma.
+                        They first settled at Mankessim, which remains the spiritual headquarters of the Fante people.
+                        From there, they expanded into autonomous states like Gomoa, Ekumfi, Abura, and Agona.
+                        Unlike the centralized Asante Empire, the Fante were a collection of independent states that
+                        formed a powerful Confederacy in the 1800s—one of the earliest organized democratic movements in
+                        West Africa—to protect themselves from both Asante incursions and European colonization.
+                        While the Fante follow a matrilineal system for property and royal succession (like other
+                        Akans), membership in an Asafo company is patrilineal (inherited from the father). This creates
+                        a "dual-lineage" system that balances power within the community.
+                    </p>
+                </div>
+            </div>
+
+
+
+            <div class="culture-row reverse" id="row6">
+                <div class="culture-image-card" onclick="openVideo('DT_rKmxuTho')">
+                    <img src="/images/odwira-festival.jpg" alt="Akuapem" loading="lazy">
+                    <div class="play-overlay">
+                        <div class="play-btn">▶</div>
+                    </div>
+                </div>
+                <div class="culture-text">
+                    <h2>The Akuapem People</h2>
+                    <p>
+                        The Akuapem people of the Eastern Region are a unique blend of Guan and Akan ancestry, often
+                        described as the "thousand groups" (Nkuu apem). They are historically regarded as the most
+                        respectful and peaceful of the ethnic groups, a reputation born from their history of diplomacy.
+                        Their cultural peak is the Odwira Festival, a period of purification and harvest celebration
+                        that also marks their 1826 victory over the Asante at the Battle of Akatamanso. Their heritage
+                        is tied to the lush Akwapim hills, where they pioneered Ghana's early cocoa industry and
+                        established some of the nation’s first formal educational institutions.
+                        The state is a "contact zone" between the Patriarchal Guans (indigenous settlers like the Larteh
+                        and Kyerepong) and the Matriarchal Akans (Akyem immigrants who were invited to help lead the
+                        state).The Abotakyi Accord (1733): This was the "founding contract" of the Akuapem State. The
+                        Guan communities met at Abotakyi and swore an oath to form a unified political structure under
+                        the Akyem dynasty (the Ofori Stool). This is a rare historical example of different ethnic
+                        groups choosing to merge for the sake of peace and security.
+                        Tetteh Quarshie’s Mampong Farm: In 1879, Tetteh Quarshie planted the first cocoa seeds in
+                        Mampong-Akwapim after bringing them from Fernando Po. This single act of agricultural
+                        "patriotism" transformed Ghana’s economy forever.
+
+                        Botanical Heritage: The Aburi Botanical Gardens (established in 1890) stands as a testament to
+                        the region’s role in scientific research and environmental preservation.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </section>
+
+    <div class="video-modal" id="videoModal">
+        <div class="modal-container">
+            <span class="close-modal" onclick="closeVideo()">&times;</span>
+            <div class="video-wrapper">
+                <iframe id="youtubePlayer" src="" frameborder="0" allow="autoplay; encrypted-media"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+
+    <!-- map for all 16 regions and their occupations, leaders and contribution 
+    to nation developments -->
+    <section id="regional-node">
+        <div class="map-header-container glass-core">
+            <span class="header-tag">Governance & Economy</span>
+            <h2 class="gallery-title">The <span>16 Regions</span> of Ghana</h2>
+            <p class="gallery-subtitle">Click a region to explore its economic pulse and leadership legacy.</p>
+        </div>
+
+        <div id="region-map"></div>
+
+        <p class="source-citation">Data Source: Ghana Statistical Service (PHC 2021) & AfDB Economic Outlook 2024</p>
+    </section>
+
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+
+
+    <!-- documentation of  important info section -->
+
+    <section id="national-heritage-editorial">
+        <div class="editorial-container glass-core">
+            <header class="editorial-header">
+                <span class="editorial-date">National Archive | Vol. 01</span>
+                <h1 class="editorial-main-title">Heritage is the <span>"Why"</span> & Patriotism is the
+                    <span>"How"</span>
+                </h1>
+                <div class="editorial-divider"></div>
+            </header>
+
+            <div class="editorial-grid">
+                <aside class="editorial-sidebar">
+                    <div class="philosophy-box">
+                        <h3>The Cycle</h3>
+                        <p>Sacrifice • Identity • Responsibility</p>
+                    </div>
+                    <div class="quote-block">
+                        "If heritage is the Soul of the nation, then patriotism is the Body that protects it."
+                    </div>
+                </aside>
+
+                <article class="editorial-content">
+                    <p class="drop-cap">
+                        Heritage is the foundation—the culture, symbols, and history we inherited.
+                        Patriotism is the active devotion we show to protect and grow that inheritance.
+                        Based on Ghana's history, they relate through a cycle of Sacrifice, Identity, and
+                        Responsibility.
+                    </p>
+
+                    <div class="news-columns">
+                        <section class="sub-article">
+                            <h4>1. The Sacrifice</h4>
+                            <h5>Heritage as the Motivation for Patriotism</h5>
+                            <p>The "Big Six" and the veterans of 1948 didn't fight for a blank map; they fought because
+                                of their heritage. Leaders like J.B. Danquah researched the ancient Ghana Empire,
+                                realizing their ancestors were powerful and wealthy.
+                                Dr. J.B. Danquah spent years in the British Museum and archives researching the Ancient
+                                Ghana Empire (which existed in the Mali/Mauritania region).
+                                He discovered a powerful, gold-rich, and intellectually advanced civilization. By
+                                linking the people of the Gold Coast to this empire, he provided proof that Africans
+                                were capable of self-governance long before Europeans arrived.
+                                This heritage transformed the independence movement from a "rebellion" into a
+                                "restoration." It gave the "Big Six" the moral authority to demand a return to
+                                greatness.
+                            </p>
+                        </section>
+
+                        <section class="sub-article">
+                            <h4>2. The Symbols</h4>
+                            <h5>Heritage as the Language of Patriotism</h5>
+                            <p>When a Ghanaian salutes the flag, they salute heritage. The Red represents the blood of
+                                ancestors. Using ancient Adinkra symbols like <em>Gye Nyame</em> in modern government
+                                says: "Our modern nation is built on our ancient wisdom."
+                                The Parliament of Ghana uses a mace (the symbol of authority) that is heavily decorated
+                                with Adinkra symbols like the Sankofa (Learning from the past) and Gye Nyame (God's
+                                Supremacy). This implies that no law is passed without respecting the wisdom of the
+                                elders.
+                                The official chair of the President often features the Bi Nka Bi (No one should bite
+                                another), symbolizing the patriotic duty to maintain peace and avoid civil strife.
+                                Using these symbols in architecture (like the Jubilee House) ensures that the "visual
+                                language" of the state remains authentically African rather than purely colonial.
+                            </p>
+                        </section>
+
+                        <section class="sub-article">
+                            <h4>3. The Responsibility</h4>
+                            <h5>Protecting Heritage as a Patriotic Duty</h5>
+                            <p>Being a patriot means being a custodian. Protecting the "Green" in the flag (our land)
+                                from destruction like Galamsey is a patriotic act.
+                                llegal mining (Galamsey) is framed here as an "unpatriotic act" because it destroys the
+                                very water bodies (like the Pra, Birim, and Ankobra) that sustained our ancestors.
+                                A patriot acts as a whistleblower and a protector of the soil. Safeguarding the
+                                environment ensures that the "Green" in the flag remains a reality for future
+                                generations, maintaining Economic Sovereignty through sustainable agriculture.
+                                Reclaiming devastated lands is presented as a modern-day battle, similar to the
+                                independence struggles of the past.
+                            </p>
+                        </section>
+                    </div>
+                </article>
+            </div>
+
+            <footer class="editorial-footer">
+                <p>Official Documentation of the Heritage Hub Digital Archive</p>
+            </footer>
+        </div>
+    </section>
+
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+
+
+    <!-- adinkra and national athem section  -->
+
+    <section id="spirit-lexicon-node">
+        <div class="anthem-glass-card">
+            <div class="player-flex">
+                <button id="anthem-control-btn" class="glow-play-btn">▶</button>
+                <div class="anthem-info">
+                    <span class="label">Ghana National Anthem</span>
+                    <h3>God Bless Our Homeland Ghana</h3>
+                </div>
+                <audio id="gh-anthem-audio" src="/audios/gh.mp3"></audio>
+            </div>
+            <div class="subtitle-box">
+                <p id="active-lyric-line">Click play to begin the anthem...</p>
+            </div>
+        </div>
+
+        <div class="adinkra-grid-container">
+            <header class="section-title">
+                <h2>The Adinkra <span>Lexicon</span></h2>
+                <p class="ayira_text">Exploring the visual language of Ghanaian patriotism.</p>
+            </header>
+
+            <div class="glass-cards-grid" id="adinkra-render-track">
+            </div>
+        </div>
+    </section>
+
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+    <!-- adinkra history documentation -->
+
+    <section id="adinkra-history-editorial" class="hist-section-wrap">
+        <div class="hist-container">
+            <div class="hist-header Reveal-on-scroll">
+                <span class="hist-category">Special Documentation</span>
+                <h2 class="hist-main-title">The Genesis of Adinkra: A Thread of Unity</h2>
+                <div class="hist-divider"></div>
+            </div>
+
+            <div class="hist-content-grid">
+                <article class="hist-main-text Reveal-on-scroll">
+                    <p class="hist-dropcap">T</p>
+                    <p>he origin of Adinkra symbols traces back to the early 19th century, specifically linked to Nana
+                        Adinkra Pane, the King of Gyaman (now part of modern-day Côte d'Ivoire). Following a conflict
+                        with the Asante Empire, the symbols were integrated into Asante culture, where they evolved from
+                        funerary cloth designs into a sophisticated visual language representing the complex
+                        ethno-philosophies of the Ghanaian people.</p>
+
+                    <h3>A Catalyst for Patriotism</h3>
+                    <p>Today, Adinkra serves as more than just art; it is a "Silent Language." Symbols like <strong>Bi
+                            Nka Bi</strong> (No biting one another) and <strong>Nkonsonkonson</strong> (Chain links) are
+                        frequently cited by the <em>Ghana Information Ministry</em> as foundational metaphors for
+                        national unity. They remind citizens that despite political or ethnic differences, the strength
+                        of the nation lies in our interconnectedness.</p>
+
+                    <blockquote class="hist-quote">
+                        "Adinkra symbols are the visual embodiment of our values—reminding every Ghanaian that we are
+                        bound by history and fueled by a collective destiny."
+                    </blockquote>
+                </article>
+
+                <aside class="hist-sidebar Reveal-on-scroll">
+                    <div class="hist-card">
+                        <h4>Historical Significance</h4>
+                        <ul class="hist-fact-list">
+                            <li><strong>Unity:</strong> Symbols provide a common identity across all 16 regions.</li>
+                            <li><strong>Diplomacy:</strong> Used in state regalia to signal peace and sovereignty.</li>
+                            <li><strong>Education:</strong> Embedded in the national curriculum to foster civic pride.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="hist-graphic-box">
+                        <img src="/SVGs/symbol17.svg" class="hist-floating-svg" alt="Unity" loading="lazy">
+                        <span class="oya">Authentic Heritage Documentation &copy; 2026</span>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+
+
+
+    <!-- gallery section -->
+    <section id="exclusive-gallery-area">
+
+        <div class="exclusive-header-container glass-core">
+
+            <span class="header-tag">ab_owns_it</span>
+            <h1 class="gallery-title">The <span>Premium</span> Gallery</h1>
+            <p class="gallery-subtitle">Lets Explore the Beauty of our Country</p>
+        </div>
+
+        <div class="exclusive-gallery-grid">
+
+            <div class="premium-asset-card c1 glass-core gallery_entry_point"><img
+                    src="https://i.pinimg.com/1200x/e5/52/57/e55257737d7d4821147d3bc67385818e.jpg" alt="1"
+                    loading="lazy"></div>
+
+            <div class="premium-asset-card c2 glass-core gallery_entry_point"><img
+                    src="/images/cultural img menhyia.jpg" alt="2" loading="lazy"></div>
+
+            <div class="premium-asset-card c3 glass-core gallery_entry_point"><img src="/images/national theater.jpg"
+                    alt="3" loading="lazy"></div>
+
+            <div class="premium-asset-card c4 glass-core gallery_entry_point"><img src="/images/north2.jpg" alt="4"
+                    loading="lazy">
+            </div>
+
+            <div class="premium-asset-card c5 glass-core gallery_entry_point"><img src="/images/osagefo x ali.jpg"
+                    alt="5" loading="lazy"></div>
+
+            <div class="premium-asset-card c6 glass-core gallery_entry_point wide-mobile"><img
+                    src="/images/elmina 2.jpg" alt="6" loading="lazy"></div>
+
+            <div class="premium-asset-card c7 glass-core gallery_entry_point"><img src="/images/larabanga.jpg" alt="7"
+                    loading="lazy">
+            </div>
+
+            <div class="premium-asset-card c8 glass-core gallery_entry_point"><img src="/images/osagefo.jpg" alt="8"
+                    loading="lazy">
+            </div>
+
+            <div class="premium-asset-card c9 glass-core gallery_entry_point wide-mobile"><img
+                    src="/images/asantehene.jpg" alt="9" loading="lazy"></div>
+
+            <div class="premium-asset-card c10 glass-core gallery_entry_point"><img
+                    src="https://i.pinimg.com/1200x/1a/b4/4f/1ab44f82fcd44d1b30ea3cf857c13fdf.jpg" alt="10"
+                    loading="lazy"></div>
+
+            <div class="premium-asset-card c11 glass-core gallery_entry_point wide-mobile"><img
+                    src="https://i.pinimg.com/1200x/f4/1d/f5/f41df51ecee7996e3d444cea56fa394d.jpg" alt="11"
+                    loading="lazy"></div>
+
+            <div class="premium-asset-card c12 glass-core gallery_entry_point"><img
+                    src="https://i.pinimg.com/1200x/a8/35/76/a835766a9d86ffed4ac410f2fd19e997.jpg" alt="12"
+                    loading="lazy"></div>
+
+            <div class="premium-asset-card c13 glass-core gallery_entry_point"><img
+                    src="https://i.pinimg.com/1200x/ac/09/e2/ac09e2e5db9122f2ab1c7bc7d1f64535.jpg" alt="13"
+                    loading="lazy"></div>
+
+            <div class="premium-asset-card c14 glass-core gallery_entry_point">
+                <img src="https://i.pinimg.com/736x/ea/e9/45/eae945f65b76e2f095d7cd82f77969ae.jpg" alt="14"
+                    loading="lazy">
+            </div>
+
+            <div class="premium-asset-card c15 glass-core gallery_entry_point">
+                <img src="https://i.pinimg.com/1200x/98/21/e1/9821e128b5f5f0b63bc062d715f66e2b.jpg" alt="15"
+                    loading="lazy">
+            </div>
+
+            <div class="premium-asset-card c16 glass-core gallery_entry_point wide-mobile">
+                <img src="https://i.pinimg.com/1200x/97/59/74/9759745ba1decf02122aafd634b4d19d.jpg" alt="16"
+                    loading="lazy">
+            </div>
+
+            <div class="premium-asset-card c17 glass-core gallery_entry_point">
+                <img src="https://i.pinimg.com/736x/fb/a3/23/fba3239c4260bd47e63ce3a8143713e0.jpg" alt="17"
+                    loading="lazy">
+            </div>
+
+            <div class="premium-asset-card c18 glass-core gallery_entry_point">
+                <img src="https://i.pinimg.com/1200x/a0/fd/96/a0fd967143cdabbbf472f44d71561122.jpg" alt="18"
+                    loading="lazy">
+            </div>
+
+            <div class="premium-asset-card c19 glass-core gallery_entry_point wide-mobile"><img
+                    src="https://i.pinimg.com/1200x/ac/fb/00/acfb00df51639ea15a5ff1a0ce17c20d.jpg" alt="19"
+                    loading="lazy"></div>
+
+            <div class="premium-asset-card c20 glass-core gallery_entry_point"><img
+                    src="https://i.pinimg.com/1200x/06/15/e1/0615e14d69e07702fffe080c74e1b7e2.jpg" alt="20"
+                    loading="lazy"></div>
+
+            <div class="premium-asset-card c21 glass-core gallery_entry_point"><img
+                    src="https://i.pinimg.com/1200x/da/67/8b/da678b2835ac4637622e699c37bfb775.jpg" alt="21"
+                    loading="lazy"></div>
+
+            <div class="premium-asset-card c22 glass-core gallery_entry_point wide-mobile"><img
+                    src="https://i.pinimg.com/736x/19/64/df/1964dfdc3c733148c017dcd1beeee446.jpg" alt="22"
+                    loading="lazy"></div>
+
+            <div class="premium-asset-card c23 glass-core gallery_entry_point"><img
+                    src="https://i.pinimg.com/736x/28/75/f0/2875f0ab209308255d3421b6e5883b77.jpg" alt="23"
+                    loading="lazy"></div>
+
+
+        </div>
+
+
+    </section>
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+    <!-- quiz section html -->
+
+    <section id="heritage-quiz-trigger" class="quiz-viewport">
+        <div id="quiz-card" class="quiz-glass-card">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <div id="progress-bar" class="progress-fill"></div>
+                </div>
+                <span id="question-number">Question 1/10</span>
+            </div>
+
+            <div id="quiz-content">
+                <h2 id="question-text">Which Ghanaian landmark is the oldest European building in Sub-Saharan Africa?
+                </h2>
+                <div class="options-grid" id="options-container">
+                </div>
+            </div>
+
+            <div id="quiz-success" class="success-node" style="display: none;">
+                <div class="success-icon">🇬🇭</div>
+                <h2>Submission Successful!</h2>
+                <p>Thank you for taking time to answer some historical questions of our beloved country Ghana.
+                    1.Elmina castle <br> 2.Volta River <br> 3.Savannah <br> 4.Kwame Nkrumah <br> 5.Asanti <br> 6.Nzulezu
+                    <br>7.Gold Coast <br>8.6th March <br>9.Mt Afadja <br> 10.Kumasi
+                </p>
+                <h1 class="akwaaba-text">Akwaaba to GHANA</h1>
+            </div>
+        </div>
+    </section>
+
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+
+    <!-- contact page html -->
+    <section id="heritage-contact-node">
+        <div class="neon-particle-bg"></div>
+
+        <div class="glass-contact-wrap">
+            <h1 class="main-contact-title">Contact Us</h1>
+
+            <div class="contact-dual-grid">
+                <aside class="contact-sidebar">
+                    <h2>Contact info</h2>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span class="info-icon">📞</span>
+                            <a href="tel:+233266293073">+233 266293073</a>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">✉️</span>
+                            <a href="mailto:bernardaboagye436@gmail.com">bernardaboagye436@gmail.com</a>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">🌐</span>
+                            <span>Heritage Hub</span>
+                        </div>
+                    </div>
+                </aside>
+
+                <form id="patriotic-contact-form" action="https://formspree.io/f/mojyqklr" method="POST"
+                    class="contact-main-form">
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>First Name:</label>
+                            <input type="text" name="fname" placeholder="Bernard kwaku Aboagye" required>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Nationality:</label>
+                            <input type="text" name="nationality" placeholder="e.g. Ghanaian" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Email:</label>
+                            <input type="email" name="email" placeholder="nomagic91@gmail.com" required>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Age Range:</label>
+                            <select name="age_range" class="glass-select" required>
+                                <option value="" disabled selected>Select age</option>
+                                <option value="18-25">18 - 25</option>
+                                <option value="26-35">26 - 35</option>
+                                <option value="36-50">36 - 50</option>
+                                <option value="51+">51+</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Phone:</label>
+                            <input type="tel" name="phone" placeholder="0266293073" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Make an enquiry:</label>
+                        <textarea name="message" rows="4" placeholder="Your message..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-submit-btn">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div id="contact-success-overlay" class="spirit-overlay-mask" style="display: none;">
+        <div class="success-glass-card">
+            <div class="success-flag-anim">🇬🇭</div>
+            <h3 class="the_key">Medaase!</h3>
+            <p class="project-msg">Thank you for your support and helping to project our nation to the world.</p>
+            <p class="akwaaba-text">Akwaaba to the Heritage Hub.</p>
+
+            <audio id="success-anthem-audio" src="/audios/Yen_Ara_Asaseni.mp3" loop></audio>
+
+            <button class="success-dismiss-btn" onclick="closeContactPopup()">Continue Exploring</button>
+        </div>
+    </div>
+    <div class="hero_buttom_design">
+
+    </div>
+
+
+    <!-- footer section -->
+
+    <footer class="hub-footer">
+        <div class="footer-top-banner">
+            <div class="banner-container">
+                <div class="pillar">
+                    <img src="/SVGs/symbol_sankofa.svg" alt="Sankofa" loading="lazy">
+                    <div class="pillar-info">
+                        <h3>SANKOFA</h3>
+                        <p>Learn from the past</p>
+                    </div>
+                </div>
+                <div class="pillar">
+                    <img src="/SVGs/symbol_heritage.svg" alt="Heritage" loading="lazy">
+                    <div class="pillar-info">
+                        <h3>HERITAGE</h3>
+                        <p>Our history shapes our future</p>
+                    </div>
+                </div>
+                <div class="pillar">
+                    <img src="/SVGs/noun_cul.svg" alt="Culture" loading="lazy">
+                    <div class="pillar-info">
+                        <h3>CULTURE</h3>
+                        <p>Living traditions, timeless pride</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom-panel">
+            <div class="panel-container">
+                <div class="footer-grid">
+
+                    <div class="footer-col brand-col">
+                        <img src="/SVGs/noun-hope-26346.svg" class="f-logo" alt="Logo" loading="lazy">
+                        <div class="f-brand-text">
+                            <h4>THE HERITAGE HUB</h4>
+                            <p>Preserving Ghana's legacy for generations to come. <br> Bernard Kumi Aboagye(UI/UX
+                                Designer)</p>
+                        </div>
+                    </div>
+
+                    <div class="footer-col nav-col">
+                        <h5>NAVIGATION</h5>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#heritageSection">Atlas</a></li>
+                            <li><a href="#our_herit">Cultural Mosaic</a></li>
+                            <li><a href="#exclusive-gallery-area">Gallery</a></li>
+                            <li><a href="#national-heritage-editorial">Documentations</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col credits-col">
+                        <h5>CREDITS</h5>
+                        <p>Pearson BTEC Foundation Diploma</p>
+                        <p>Digital Archive Project 2026</p>
+                        <p>NationalAnthems.info - Ghana</p>
+                        <p>The Accra Architecture Archive</p>
+                        <p>UNESCO World Heritage List</p>
+                        <p>Ghana Museums and Monuments Board</p>
+                        <p></p>
+                        <div class="source-links">
+                            <a href="https://thenounproject.com/browse/icons/term/adinkra-symbols/" target="_blank">SVG
+                                Symbols: The Noun Project</a>
+                            <a href="https://moi.gov.gh/" target="_blank">Data: Ministry of Information Ghana</a>
+                            <a href="https://whc.unesco.org/en/list/34" target="_blank">Data: UNESCO World Heritage
+                                Centre</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-copyright">
+                    <p>&copy; 2026 The Heritage Hub. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script>
+
+        // SECTION: Heritage landmark Section 
+
+        // SECTION: Heritage landmark Section 
+
+        // 1. Heritage Intersection Observer (Handles visibility animations)
+        (function () {
+            const heritageOptions = { threshold: 0.15 };
+            const heritageObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, heritageOptions);
+
+            const heritageEl = document.getElementById('heritageSection');
+            if (heritageEl) heritageObserver.observe(heritageEl);
+        })(); // <--- FIXED: Added missing closing braces here
+
+
+        // 2. Heritage Modal System (Handles "Learn More" clicks)
+        (function () {
+            const hModal = document.getElementById('heritageModal');
+            const hTitle = document.getElementById('heritageModalTitle');
+            const hBody = document.getElementById('heritageModalBody');
+            const hScroll = document.querySelector('#heritageModal .modal-scroll-viewport');
+
+            window.showHeritageHistory = function (name, info) {
+                if (!hModal || !hTitle || !hBody) return;
+
+                hTitle.innerText = name;
+                hBody.innerText = info;
+
+                // Reset scroll position to top
+                if (hScroll) hScroll.scrollTop = 0;
+
+                hModal.style.display = 'flex';
+                document.body.style.overflow = 'hidden'; // Lock background scroll
+            };
+
+            window.closeHeritageModal = function () {
+                if (hModal) {
+                    hModal.style.display = 'none';
+                    document.body.style.overflow = 'auto'; // Unlock background scroll
+                }
+            };
+
+            // Close when clicking the dark background
+            window.addEventListener('click', function (e) {
+                if (e.target === hModal) {
+                    closeHeritageModal();
+                }
+            });
+        })();
+
+        //SECTION: Hero Second 
+
+        (function () {
+            const textObserverOptions = { threshold: 0.2 };
+            const textObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in-visible');
+                        textObserver.unobserve(entry.target);
+                    }
+                });
+            }, textObserverOptions);
+
+            const textTarget = document.getElementById('animatedText');
+            if (textTarget) textObserver.observe(textTarget);
+        })();
+
+
+
+
+        /** * SECTION: Hero Third 
+         */
+        (function () {
+            const heroScrollObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('slide-active');
+                        heroScrollObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.25 });
+
+            const heroCard = document.getElementById('scrollTargetCard');
+            if (heroCard) heroScrollObserver.observe(heroCard);
+        })();
+
+
+
+        //SECTION: Tapestry Section 
+
+        (function () {
+            const tapestryOptions = { threshold: 0.2 };
+            const tapestryObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('reveal');
+                    }
+                });
+            }, tapestryOptions);
+
+            document.querySelectorAll('.culture-row').forEach(row => tapestryObserver.observe(row));
+
+            const v_modal = document.getElementById('videoModal');
+            const v_player = document.getElementById('youtubePlayer');
+
+            window.openVideo = function (videoId) {
+                v_player.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+                v_modal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            };
+
+            window.closeVideo = function () {
+                v_modal.style.display = 'none';
+                v_player.src = "";
+                document.body.style.overflow = 'auto';
+            };
+        })();
+
+
+
+        // documentation for adinkra history section
+
+        /* --- EDITORIAL SCROLL OBSERVER --- */
+        (function () {
+            const scrollElements = document.querySelectorAll('.Reveal-on-scroll');
+
+            const scrollObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Add the 'active' class when the section enters the viewport
+                        entry.target.classList.add('active');
+
+                        // (Optional) Stop observing once revealed to save memory
+                        // scrollObserver.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.15 // Triggers when 15% of the element is visible
+            });
+
+            scrollElements.forEach(el => {
+                scrollObserver.observe(el);
+            });
+        })();
+
+
+        //  special documentation for the editorial section
+        (function () {
+            const editorialSection = document.getElementById('national-heritage-editorial');
+
+            const editorialObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = "1";
+                        entry.target.style.transform = "translateY(0)";
+                    }
+                });
+            }, { threshold: 0.2 });
+
+            // Initial State
+            editorialSection.style.opacity = "0";
+            editorialSection.style.transform = "translateY(50px)";
+            editorialSection.style.transition = "all 1.2s ease-out";
+
+            editorialObserver.observe(editorialSection);
+        })();
+
+
+
+
+
+
+
+
+        //SECTION: Premium Gallery Section 
+
+        (function () {
+            const premium_Gallery_Elements = document.querySelectorAll('.gallery_entry_point');
+
+            const premium_Gallery_Config = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const premium_Gallery_Observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('gallery-activated');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, premium_Gallery_Config);
+
+            premium_Gallery_Elements.forEach(el => {
+                premium_Gallery_Observer.observe(el);
+            });
+        })();
+
+        // Shared Click Listener for Modals
+        window.addEventListener('click', function (event) {
+            const h_modal = document.getElementById('infoModal');
+            const v_modal = document.getElementById('videoModal');
+            if (event.target == h_modal) closeModal();
+            if (event.target == v_modal) closeVideo();
+        });
+
+
+
+
+        // the quiz section
+        /* --- HERITAGE QUIZ MODULE (Namespaced to avoid conflicts) --- */
+        (function () {
+            const heritageQuestions = [
+                { q: "Which landmark is known as the 'Oldest European building in Sub-Saharan Africa'?", a: ["Elmina Castle", "Cape Coast Castle", "Fort James", "Osu Castle"], correct: 0 },
+                { q: "The Adomi Bridge spans across which major river?", a: ["Pra River", "Tano River", "Volta River", "Ankobra River"], correct: 2 },
+                { q: "In which region would you find the Larabanga Mosque?", a: ["Northern", "Savannah", "Upper East", "North East"], correct: 1 },
+                { q: "Who is recognized as the first President of Ghana?", a: ["J.B. Danquah", "Edward Akufo-Addo", "Kwame Nkrumah", "K.A. Busia"], correct: 2 },
+                { q: "The 'Golden Stool' is the supreme symbol of which Kingdom?", a: ["Dagbon", "Ashanti", "Ga", "Fante"], correct: 1 },
+                { q: "Which village is built entirely on stilts over a lake?", a: ["Nzulezu", "Paga", "Amedzofe", "Wli"], correct: 0 },
+                { q: "Ghana was formerly known as...?", a: ["Ivory Coast", "Dahomey", "Gold Coast", "Songhai"], correct: 2 },
+                { q: "Independence Day in Ghana is celebrated on which date?", a: ["July 1st", "March 6th", "January 7th", "May 25th"], correct: 1 },
+                { q: "Which of these is the highest mountain in Ghana?", a: ["Mt. Afadja", "Mt. Atewa", "Mt. Gemi", "Mt. Krobo"], correct: 0 },
+                { q: "What is the capital city of the Ashanti Region?", a: ["Obuasi", "Mampong", "Kumasi", "Konongo"], correct: 2 }
+            ];
+
+            let currentQuizIdx = 0;
+            const quizCard = document.getElementById('quiz-card');
+            const questionDisplay = document.getElementById('question-text');
+            const optionsBox = document.getElementById('options-container');
+            const quizProgressBar = document.getElementById('progress-bar');
+            const quizCounter = document.getElementById('question-number');
+
+            /** * UNIQUE OBSERVER NAME: quizObserver 
+             * Prevents conflict with your existing 'observer' variable
+             */
+            const quizObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        quizCard.classList.add('show');
+                        // Optional: Stop observing once shown
+                        // quizObserver.unobserve(entry.target); 
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            const triggerElement = document.getElementById('heritage-quiz-trigger');
+            if (triggerElement) quizObserver.observe(triggerElement);
+
+            // QUIZ FUNCTIONALITY
+            function renderQuizStep() {
+                if (currentQuizIdx >= heritageQuestions.length) {
+                    displayFinalSuccess();
+                    return;
+                }
+
+                const currentData = heritageQuestions[currentQuizIdx];
+                questionDisplay.innerText = currentData.q;
+                quizCounter.innerText = `Question ${currentQuizIdx + 1}/10`;
+                quizProgressBar.style.width = `${((currentQuizIdx + 1) / heritageQuestions.length) * 100}%`;
+
+                optionsBox.innerHTML = '';
+                currentData.a.forEach((optionText) => {
+                    const btn = document.createElement('button');
+                    btn.className = 'option-btn';
+                    btn.innerText = optionText;
+                    btn.onclick = () => {
+                        currentQuizIdx++;
+                        renderQuizStep();
+                    };
+                    optionsBox.appendChild(btn);
+                });
+            }
+
+            function displayFinalSuccess() {
+                const contentArea = document.getElementById('quiz-content');
+                const headerArea = document.querySelector('.quiz-header');
+                const successNode = document.getElementById('quiz-success');
+
+                if (contentArea) contentArea.style.display = 'none';
+                if (headerArea) headerArea.style.display = 'none';
+                if (successNode) successNode.style.display = 'block';
+            }
+
+            // Initialize the first question
+            renderQuizStep();
+        })();
+
+
+
+
+
+        /**
+         * GLOBAL MODAL FUNCTIONS for the map
+         */
+        window.showHistory = function (name, info) {
+            const mTitle = document.getElementById('modalTitle');
+            const mBody = document.getElementById('modalBody');
+            const mdal = document.getElementById('infoModal');
+
+            if (mTitle && mBody && mdal) {
+                mTitle.innerText = name;
+                mBody.innerText = info;
+                mdal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }
+        };
+
+        window.closeModal = function () {
+            const mdal = document.getElementById('infoModal');
+            if (mdal) {
+                mdal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        };
+
+        window.addEventListener('click', (event) => {
+            const mdal = document.getElementById('infoModal');
+            if (event.target === mdal) window.closeModal();
+        });
+
+
+
+        /**
+         * MAP INITIALIZATION
+         */
+        (function () {
+            const map = L.map('map', {
+                scrollWheelZoom: false
+            }).setView([7.9465, -1.0232], 7);
+
+            L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+                attribution: '&copy; OpenStreetMap &copy; CARTO'
+            }).addTo(map);
+
+            const landmarks = [
+                {
+                    name: "Adomi Bridge",
+                    coords: [6.2394, 0.0956],
+                    img: "/images/the bridge.jpg",
+                    desc: "A silver crescent engineering marvel spanning the Volta River."
+                },
+                {
+                    name: "Larabanga Mosque",
+                    coords: [9.2185, -1.8601],
+                    img: "/images/larabanga.jpg",
+                    desc: "Ghana's oldest mosque, featuring iconic Sudanese-style mud-and-stick architecture."
+                },
+                {
+                    name: "Nzulezu Village",
+                    coords: [5.0194, -2.6033],
+                    img: "/images/nzulezu.jpg",
+                    desc: "An ancient settlement built entirely on stilts over Lake Tadane."
+                },
+                {
+                    name: "Elmina Castle",
+                    coords: [5.0825, -1.3481],
+                    img: "/images/elmina 2.jpg",
+                    desc: "The first European structure built in Sub-Saharan Africa."
+                }
+            ];
+
+            const customIcon = L.divIcon({
+                className: 'custom-marker',
+                html: `<div style="background:#f39c12; width:16px; height:16px; border-radius:50%; border:2px solid white;"></div>`,
+                iconSize: [16, 16],
+                iconAnchor: [8, 8]
+            });
+
+            landmarks.forEach(loc => {
+                const content = `
+                    <div class="popup-image-container">
+                         <img src="${loc.img}" alt="${loc.name}">
+                     </div>
+                     <div class="popup-info">
+                         <h3>${loc.name}</h3>
+                        <p>${loc.desc}</p>
+                        <button class="popup-btn" onclick="window.showHistory('${loc.name}', '${loc.desc}')">
+                            
+                      </button>
+                     </div>
+                `;
+                L.marker(loc.coords, { icon: customIcon }).addTo(map).bindPopup(content);
+            });
+
+            window.addEventListener('scroll', () => {
+                map.invalidateSize();
+            }, { once: true });
+        })();
+
+
+
+
+
+        // Regional Data map section
+        window.regionalData = {
+            "Greater Accra": {
+                coords: [5.6037, -0.1870],
+                capital: "Accra",
+                occupation: "Services, Tech & Finance",
+                contribution: "25.1%",
+                leaders: ["Kwame Nkrumah", "J.J. Rawlings", "Nana Akufo-Addo"],
+                preview: "https://www.shutterstock.com/image-photo/accr-gh-nov-04-2022-600nw-2300912827.jpg"
+            },
+            "Ashanti": {
+                coords: [6.6666, -1.6163],
+                capital: "Kumasi",
+                occupation: "Gold Mining, Cocoa & Trade",
+                contribution: "18.9%",
+                leaders: ["John Kufuor", "Otumfuo Osei Tutu II"],
+                preview: "https://thecocoapost.com/wp-content/uploads/2023/07/Galamsey-in-cocoa-production-jpg.webp"
+            },
+            "Western": {
+                coords: [4.9016, -1.7831],
+                capital: "Sekondi-Takoradi",
+                occupation: "Oil, Gas & Rubber",
+                contribution: "11.2%",
+                leaders: ["Paa Grant"],
+                preview: "https://cdn.ghanaweb.com/imagelib/pics/135/13552522.jpg"
+            },
+            "Eastern": {
+                coords: [6.0784, -0.2713],
+                capital: "Koforidua",
+                occupation: "Cocoa & Bauxite",
+                contribution: "10.4%",
+                leaders: ["J.B. Danquah"],
+                preview: "https://www.ghanabauxite.com/wp-content/uploads/2025/01/env2-1024x577.jpg"
+            },
+            "Central": {
+                coords: [5.1315, -1.2795],
+                capital: "Cape Coast",
+                occupation: "Fishing & Tourism",
+                contribution: "7.4%",
+                leaders: ["John Atta Mills"],
+                preview: "https://media02.stockfood.com/largepreviews/MjIxNDIyMjY0Nw==/71426537-Fishing-village-of-Ada-Foah-with-brightly-painted-boats-on-the-banks-of-the-Volta-River-in-the-Greater-Accra.jpg"
+            },
+            "Northern": {
+                coords: [9.4007, -0.8393],
+                capital: "Tamale",
+                occupation: "Agro-processing",
+                contribution: "6.2%",
+                leaders: ["John Mahama"],
+                preview: "https://invest-time.com/en/wp-content/uploads/2026/02/Ci-ghana-860x484.webp"
+            },
+            "Volta": {
+                coords: [6.6111, 0.4706],
+                capital: "Ho",
+                occupation: "Power & Agriculture",
+                contribution: "5.8%",
+                leaders: ["J.J. Rawlings"],
+                preview: "https://www.walkingtractors.com.gh/wp-content/uploads/2024/10/Boosting-Ghanas-Agriculture-One-Step-at-a-Time-with-Walking-Tractors.webp"
+            },
+            "Bono": {
+                coords: [7.3349, -2.3123],
+                capital: "Sunyani",
+                occupation: "Cashew & Food Crops",
+                contribution: "3.8%",
+                leaders: ["K.A. Busia"],
+                preview: "https://agrictoday.com.gh/wp-content/uploads/2020/10/Cashew-farmer.jpg"
+            },
+            "Bono East": {
+                coords: [7.5833, -1.0167],
+                capital: "Techiman",
+                occupation: "Commercial Trade",
+                contribution: "3.5%",
+                leaders: ["Nana Akumfi Ameyaw III"],
+                preview: "https://prod.cdn-medias.theafricareport.com/cdn-cgi/image/q=auto,f=auto,metadata=none,fit=cover/https://prod.cdn-medias.theafricareport.com/medias/2023/09/11/market.jpg"
+            },
+            "Ahafo": {
+                coords: [7.0, -2.5],
+                capital: "Goaso",
+                occupation: "Timber & Mining",
+                contribution: "2.9%",
+                leaders: ["Regional Chiefs"],
+                preview: "https://www.graphic.com.gh/images/2018/dec/2/timber-min.jpg"
+            },
+            "Upper West": {
+                coords: [10.0607, -2.5019],
+                capital: "Wa",
+                occupation: "Cereals & Livestock",
+                contribution: "3.1%",
+                leaders: ["Hilla Limann"],
+                preview: "https://www.primenewsghana.com/images/2019/feb/13/cattle-production.jpg"
+            },
+            "Upper East": {
+                coords: [10.7875, -0.8514],
+                capital: "Bolgatanga",
+                occupation: "Crafts & Farming",
+                contribution: "2.8%",
+                leaders: ["Cardinal Turkson"],
+                preview: "https://www.easytrackghana.com/images/photos2/mobile/wood-carving-ahwiaa-ghana.jpg"
+            },
+            "Savannah": {
+                coords: [9.0833, -1.8167],
+                capital: "Damongo",
+                occupation: "Ecotourism",
+                contribution: "2.1%",
+                leaders: ["Ndewura Jakpa"],
+                preview: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/d2/7a/17/caption.jpg?w=500&h=400&s=1"
+            },
+            "North East": {
+                coords: [10.5, -0.3667],
+                capital: "Nalerigu",
+                occupation: "Livestock Rearing",
+                contribution: "1.9%",
+                leaders: ["Dr. Bawumia"],
+                preview: "https://zaaghana.com/wp-content/uploads/2019/11/transhumance1_0.jpg"
+            },
+            "Oti": {
+                coords: [8.1333, 0.3333],
+                capital: "Dambai",
+                occupation: "Yam & Fishing",
+                contribution: "1.8%",
+                leaders: ["Regional Elders"],
+                preview: "https://i.ytimg.com/vi/rtJjSzamIm4/maxresdefault.jpg"
+            },
+            "Western North": {
+                coords: [6.125, -2.485],
+                capital: "Sefwi Wiawso",
+                occupation: "Cocoa & Bauxite",
+                contribution: "1.7%",
+                leaders: ["Nana Bumagama II"],
+                preview: "https://www.myjoyonline.com/wp-content/uploads/2025/03/bauxite.jpg"
+            }
+        };
+
+        // Regional Map
+        (function () {
+            // 1. Initialize the Map (Renamed to 'map' to match your loop)
+            const map = L.map('region-map', {
+                scrollWheelZoom: false
+            }).setView([7.9465, -1.0232], 7);
+
+            L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png').addTo(map);
+
+            // 2. Define the Popup Function BEFORE the loop
+            function createRegionPopup(name) {
+                const data = window.regionalData[name] || {
+                    capital: "N/A", occupation: "Mixed Industry", contribution: "Unknown",
+                    leaders: ["N/A"], preview: ""
+                };
+
+                return `
+            <div class="region-popup">
+                <div class="live-preview-box" style="background-image: url('${data.preview}')">
+                    <span class="live-label">● LIVE CAPITOL FEED: ${data.capital}</span>
+                </div>
+                <h3 style="color:#f39c12; margin-bottom:5px;">${name} Region</h3>
+                <div class="stat-grid">
+                    <div class="stat-item"><label>Core Economy</label><span>${data.occupation}</span></div>
+                    <div class="stat-item"><label>GDP Impact</label><span>${data.contribution}</span></div>
+                </div>
+                <p style="font-size:0.75rem; opacity:0.7; margin-top:10px;">Historic Leadership:</p>
+                <div class="leader-list">
+                    ${data.leaders.map(l => `<span class="leader-chip">${l}</span>`).join('')}
+                </div>
+                <button class="popup-btn" style="margin-top:15px; width:100%" 
+                        onclick="window.showHistory('${name}', 'Regional Discovery')">
+                    
+                </button>
+            </div>
+        `;
+            }
+
+            // 3. Build Markers for all 16 regions
+            // Make sure window.regionalData is already defined above this script!
+            if (window.regionalData) {
+                Object.keys(window.regionalData).forEach(regionName => {
+                    const data = window.regionalData[regionName];
+
+                    const marker = L.circleMarker(data.coords, {
+                        radius: 12,
+                        fillColor: "#f39c12",
+                        color: "#fff",
+                        weight: 2,
+                        fillOpacity: 0.8
+                    }).addTo(map);
+
+                    marker.bindPopup(createRegionPopup(regionName));
+
+                    marker.on('click', function (e) {
+                        map.flyTo(e.latlng, 10, { duration: 1.5 });
+                    });
+                });
+            }
+
+            // Refresh map size
+            window.addEventListener('scroll', () => map.invalidateSize(), { once: true });
+        })();
+
+
+
+        // Adinkra symbols documentation script 
+        (function () {
+            const symbolData = [
+                { name: "Gye Nyame", mean: "Except for God", duty: "Recognition of divine supremacy and national unity." },
+                { name: "Sankofa", mean: "Return and get it", duty: "Wisdom in learning from the past to build the future." },
+                { name: "Funtunfunefu", mean: "Siamese Crocodiles", duty: "Shared destiny; what affects one affects all." },
+                { name: "Dwennimmen", mean: "Ram's Horns", duty: "Strength in defense tempered with true humility." },
+                { name: "Akofena", mean: "Sword of War", duty: "Civic courage and the defense of the motherland." },
+                { name: "Adinkrahene", mean: "King of Adinkra", duty: "Striving for excellence and leadership in all fields." },
+                { name: "Eban", mean: "The Fence", duty: "Protecting the home and the sovereignty of the state." },
+                { name: "Duafe", mean: "Wooden Comb", duty: "Promoting hygiene, beauty, and cultural refinement." },
+                { name: "Nkyinkyim", mean: "Twisting", duty: "Being versatile and resilient during national trials." },
+                { name: "Osram Nsoromma", mean: "Moon and Star", duty: "Promoting love, faithfulness, and social harmony." },
+                { name: "Nyame Dua", mean: "Altar", duty: "Acting with integrity as if under divine watch." },
+                { name: "Wawa Aba", mean: "Seed of Wawa", duty: "Hardiness; never giving up on the Ghanaian dream." },
+                { name: "Nyame Nti", mean: "By God's Grace", duty: "Having faith in the nation's eventual prosperity." },
+                { name: "Ananse Ntontan", mean: "Spider's Web", duty: "Using creativity and wisdom to solve complex issues." },
+                { name: "Asase Ye Duru", mean: "Earth's Weight", duty: "Protecting the environment (Galamsey prevention)." },
+                { name: "Mate Masie", mean: "I have heard", duty: "Valuing education and the wisdom of our elders." },
+                { name: "Bese Saka", mean: "Sack of Cola", duty: "Promoting trade, hard work, and economic abundance." },
+                { name: "Aya", mean: "The Fern", duty: "Being resourceful and independent as a citizen." },
+                { name: "Mpatapo", mean: "Reconciliation", duty: "Choosing peace over conflict in national life." },
+                { name: "Bi Nka Bi", mean: "No biting", duty: "Practicing democracy and avoiding political violence." },
+                { name: "Denkyem", mean: "Crocodile", duty: "Adapting to global changes while keeping our culture." },
+                { name: "Akoma Ntoso", mean: "Joined Hearts", duty: "Building a community based on mutual understanding." },
+                { name: "Nyansapo", mean: "Wisdom Knot", duty: "Using intelligence and patience to lead the community." },
+                { name: "Okodee Mmowere", mean: "Eagle's Talons", duty: "Exercising bravery and power to protect the weak." },
+                { name: "Nkonsonkonson", mean: "Chain Links", duty: "Strengthening the bond of the family and the nation." }
+            ];
+
+            const lyricTimeline = [
+                { s: 0, t: "God bless our homeland Ghana," },
+                { s: 4, t: "And make our nation great and strong," },
+                { s: 8, t: "Bold to defend forever," },
+                { s: 12, t: "The cause of Freedom and of Right;" },
+                { s: 16, t: "Fill our hearts with true humility," },
+                { s: 20, t: "Make us cherish fearless honesty," },
+                { s: 24, t: "And help us to resist oppressors' rule" },
+                { s: 28, t: "With all our will and might for evermore." }
+            ];
+
+            const track = document.getElementById('adinkra-render-track');
+
+            // BUILD THE 25 CARDS
+            symbolData.forEach((info, index) => {
+                const symbolNumber = index + 1; // This creates 1, 2, 3... up to 25
+
+                const card = document.createElement('div');
+                card.className = 'adinkra-glass-card';
+                card.innerHTML = `
+        <div class="symbol-img-box">
+            <img src="/SVGs/symbol${symbolNumber}.svg" 
+                 onerror="this.src='/SVGs/noun-past-experience-26358.svg'">
+        </div>
+        <h4>${info.name}</h4>
+        <span class="meaning">${info.mean}</span>
+        <p class="desc">${info.duty}</p>
+    `;
+                track.appendChild(card);
+            });
+
+            // ANTHEM PLAYER LOGIC
+            const audio = document.getElementById('gh-anthem-audio');
+            const btn = document.getElementById('anthem-control-btn');
+            const lyricDisplay = document.getElementById('active-lyric-line');
+
+            btn.onclick = () => {
+                if (audio.paused) { audio.play(); btn.innerText = "⏸"; }
+                else { audio.pause(); btn.innerText = "▶"; }
+            };
+
+            audio.ontimeupdate = () => {
+                const time = audio.currentTime;
+                const line = lyricTimeline.reduce((prev, curr) => (time >= curr.s ? curr : prev));
+                if (lyricDisplay.innerText !== line.t) {
+                    lyricDisplay.style.opacity = 0;
+                    setTimeout(() => { lyricDisplay.innerText = line.t; lyricDisplay.style.opacity = 1; }, 200);
+                }
+            };
+        })();
+
+
+        // Contact Form
+        (function () {
+            const form = document.getElementById('patriotic-contact-form');
+            const successOverlay = document.getElementById('contact-success-overlay');
+            const successAnthem = document.getElementById('success-anthem-audio');
+
+            if (form) {
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+
+                    if (successOverlay) {
+                        successOverlay.style.display = 'flex';
+                        document.body.style.overflow = 'hidden';
+
+                        if (successAnthem) {
+                            setTimeout(() => {
+                                successAnthem.play();
+                            }, 500);
+                        }
+                    }
+                });
+            }
+
+            window.closeContactPopup = function () {
+                if (successOverlay) {
+                    successOverlay.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                    if (successAnthem) {
+                        successAnthem.pause();
+                    }
+                }
+            };
+        })();
+
+
+
+        // Legendary Profiles
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const legMemberData = {
+                'nkrumah': {
+                    name: 'Dr. Kwame Nkrumah',
+                    role: 'Founder of the CPP & First President of Ghana',
+                    history: 'After studying at Lincoln University and the LSE, Nkrumah returned to the Gold Coast in 1947. Initially the Secretary of the UGCC, he broke away to form the CPP in 1949 to demand "Self-Government Now." His leadership led to the 1957 independence, making Ghana the first sub-Saharan African nation to break from colonial rule.On March 6, 1957, Nkrumah stood at the Old Polo Grounds in Accra and declared Ghanas independence. His foreign policy was defined by the African Unity project; he was a founding father of the Organization of African Unity (OAU) in 1963. Domestically, he launched massive infrastructure projects, including the Akosombo Dam, the Tema Harbour, and the University of Science and Technology (KNUST), aiming to transform Ghana into a modern industrial power.Though his presidency ended in a 1966 coup while he was en route to Hanoi, Nkrumah remains the most influential figure in 20th-century African history. He was voted "Africas Man of the Millennium" by the BBC in 2000. His published works, including Neo-Colonialism: The Last Stage of Imperialism, continue to serve as the theoretical foundation for African economic independence.'
+                },
+                'danquah': {
+                    name: 'Dr. J.B. Danquah',
+                    role: 'The Doyen of Gold Coast Politics',
+                    history: 'A brilliant lawyer and historian, Danquah is legally credited with suggesting the name "Ghana" for the newly independent nation. He founded the UGCC, the first nationalist movement in the Gold Coast.Born in December 1895 in Bepong-Kwahu, Danquah was a man of immense scholarly weight. He earned his Ph.D. and Law degree from the University of London, becoming the first African to receive a Doctorate from a British University. His legal mind was matched only by his philosophical curiosity. His seminal work, The Akan Doctrine of God (1944), challenged Western perceptions of African spirituality, arguing that the Akan concept of the Supreme Being was sophisticated, monotheistic, and deeply ethical.Danquah’s most enduring legacy is the name of the country itself. Through rigorous historical research, he traced the linguistic and cultural roots of the Akans back to the Ancient Ghana Empire (located in the Western Sudan region). He argued that the people of the Gold Coast were descendants of this great empire and proposed that upon independence, the colonial name be discarded in favor of "Ghana." This move was a masterstroke of psychological decolonization, reconnecting a modern people with their ancient glory.In August 1947, Danquah founded the United Gold Coast Convention (UGCC) at Saltpond. The UGCC was the first unified nationalist movement to demand self-government. It was Danquah who strategically invited Kwame Nkrumah back to the country to serve as Secretary, a decision that would change the course of history. As one of the "Three Lawyers" within the Big Six, he provided the legal framework for the petitions sent to the British following the 1948 Accra riots, forcing the colonial office to establish the Watson Commission.Danquah was a staunch believer in Rule of Law and constitutional democracy. He often found himself in opposition to the more radical CPP, advocating for a federal system of government that respected traditional authorities and individual liberties. Despite his imprisonment under the Preventive Detention Act in his later years, he never wavered in his principles. He died at Nsawam Medium Security Prison in 1965, leaving behind a legacy as a martyr for democratic freedom and the primary intellectual architect of Ghanaian statehood.'
+                },
+                'obetsebi': {
+                    name: 'Emmanuel Obetsebi-Lamptey',
+                    role: 'Lead Strategist & Legal Advocate',
+                    history: 'Educated at the University of London, he was nicknamed "Liberty Lamptey" for his fearless defense of civil rights. He played a critical role in organizing the 1948 boycotts.Born in 1902 in the village of Ode, a suburb of Accra, Obetsebi-Lamptey was a product of the Ga heartland. He traveled to the United Kingdom to study law at the University of London and was called to the Bar at the Inner Temple in 1939. During his years in London, he was not just a student but a political activist, working closely with other West African intellectuals to challenge the legal basis of colonial rule. His legal training gave him the tools to fight the British using their own laws.Upon his return to the Gold Coast, he became a founding member of the United Gold Coast Convention (UGCC). He earned the nickname "Liberty Lamptey" because of his fearless stance on civil liberties. He was a primary organizer of the 1948 Anti-Inflation Boycott, where he encouraged local traders and consumers to refuse to buy high-priced European goods. This economic pressure, combined with the subsequent 1948 riots, served as the turning point that forced the British colonial government to realize that the people were ready for self-determination.Within the Big Six, Obetsebi-Lamptey was part of the "Three Lawyers" (alongside Danquah and Akufo-Addo) who took the lead in drafting the legal petitions following the arrest of the nationalist leaders. He was a member of the Coussey Committee on Constitutional Reform, where he argued for a system that protected the individual rights of Ghanaians. His legal philosophy focused on ensuring that a free Ghana would be a land governed by law, not by the whims of a single leader.Obetsebi-Lamptey’s later years were marked by a tragic struggle for democratic principles. Despite failing health, he continued to oppose what he saw as the drift toward authoritarianism in the post-independence era. He passed away in 1963, a martyr for the cause of a pluralistic and free Ghana. Today, he is immortalized not only through the Obetsebi-Lamptey Interchange in Accra but as a symbol of the intellectual courage required to challenge an empire.'
+                },
+                'akufo-addo': {
+                    name: 'Edward Akufo-Addo',
+                    role: 'Chief Justice & Ceremonial President',
+                    history: 'Akufo-Addo was one of the "Three Lawyers" who drafted the formal grievances after the 1948 riots. He served as a Justice of the Supreme Court and later became the Chief Justice.Born in 1906 in Akropong-Akuapem, Edward Akufo-Addo was a scholar of exceptional pedigree. He was educated at the Presbyterian Training College in Akropong and later won a scholarship to St. Peters College, Oxford University, where he studied Philosophy, Politics, and Economics (PPE) and later trained in Law. By the time he was called to the Bar at the Middle Temple in London in 1940, he had developed a deep-seated belief that the only way to achieve lasting independence was through a rigid, unshakeable legal framework.Upon returning to the Gold Coast, he established a private practice and became a founding member of the United Gold Coast Convention (UGCC). Following the 1948 riots triggered by the shooting of WWII veterans, Akufo-Addo was arrested alongside the other members of the Big Six. He was one of the "Three Lawyers" (with Danquah and Obetsebi-Lamptey) who took the technical lead in drafting the legal petitions to the British Secretary of State. His meticulous legal phrasing forced the colonial government to realize that the Gold Coast was not just rebelling, but was legally prepared for sovereignty.Akufo-Addo’s greatest contribution to Ghana was the professionalization of the law. He was a member of the Coussey Committee on Constitutional Reform, which paved the way for the first native-led government. Post-independence, he served as a Justice of the Supreme Court of Ghana. In 1966, he was appointed Chief Justice, where he worked to restore the independence and integrity of the courts, ensuring that the law remained the final arbiter of truth, regardless of political pressure.In 1970, his career reached its pinnacle when he was elected President of the Second Republic of Ghana. In this ceremonial role, he provided a steady, fatherly hand during a time of fragile democracy. He used his position to advocate for a "Separation of Powers," a principle that remains a cornerstone of Ghana’s current 4th Republic constitution. He passed away in 1979, remembered as the man who transitioned Ghana from the heat of the independence struggle into the cool, stable halls of a modern judicial state.'
+                },
+                'ako-adjei': {
+                    name: 'Dr. Ebenezer Ako-Adjei',
+                    role: 'The Great Unifier & Diplomat',
+                    history: 'Ako-Adjei is the one who recommended Kwame Nkrumah to the UGCC. He served as Ghana’s first Minister for Foreign Affairs and was instrumental in establishing Ghana’s diplomatic missions.Born in 1916 in Adjeikrom, Ako-Adjei was a brilliant scholar who excelled at Accra Academy before traveling to the United States. He studied at Lincoln University, where he became close friends with Kwame Nkrumah. He later earned a Master’s degree in Sociology from Columbia University and a Law degree from the London School of Economics. This rare combination of sociology and law gave him a unique perspective on how to restructure a society coming out of colonial rule.Ako-Adjei’s most significant contribution to Ghanaian history was a selfless act of political foresight. In 1947, when the United Gold Coast Convention (UGCC) needed a full-time General Secretary to organize the movement, Ako-Adjei was offered the job. He declined, famously stating that he knew a man in London who was better suited for the task: Kwame Nkrumah. By recommending his friend and paying for part of Nkrumahs passage home, Ako-Adjei effectively launched the final phase of the independence struggle.After the 1948 riots and the eventual transition to self-rule, Ako-Adjei became a key member of Nkrumah’s cabinet. As the first Minister for Foreign Affairs, he was tasked with building Ghana’s international identity from scratch. He was a fierce advocate for the "Africanization" of the Civil Service, arguing that for independence to be real, the administrative and diplomatic machinery of the state had to be run by Ghanaians, not colonial officers. He established the first Ghanaian embassies in London, Washington, and across the African continent.Ako-Adjei’s career was defined by his commitment to Pan-Africanism and international cooperation. He played a lead role in the 1958 Conference of Independent African States, which laid the groundwork for the African Union. Despite the political turbulence of the 1960s, he remained a respected elder statesman. He passed away in 2002, recognized as the "Great Unifier" who prioritized the success of the nation over his own personal political ambition.'
+                },
+                'ofori-atta': {
+                    name: 'William Ofori-Atta',
+                    role: 'The "Paa Willie" of the Revolution',
+                    history: 'Known for his humility and integrity, "Paa Willie" provided the moral compass for the movement. A devout Christian and charismatic orator, he served as Minister of Education.Born in 1910 in Kyebi, William Ofori-Atta was the son of the legendary Nana Sir Ofori Atta I, the Omanhene of Akyem Abuakwa. Despite his royal lineage, he was known for his extreme humility. He was educated at Mfantsipim School and Achimota School, where he was a contemporary of many future leaders. He later traveled to the United Kingdom to study at the University of Cambridge, where he earned a degree in Economics. His time at Cambridge was defining, as he combined rigorous Western economic theory with a deep-seated belief in traditional African communal values.Paa Willie was a founding member of the United Gold Coast Convention (UGCC). During the 1948 riots, he was arrested as one of the Big Six. While others focused on legal and political strategy, Ofori-Atta was the "People’s Orator." He had a rare gift for storytelling; he could take complex economic grievances—like the colonial governments -Cutting Down- policy on cocoa trees affected by swollen shoot disease—and explain them in a way that resonated with local farmers. He turned a political struggle into a moral crusade for justice.Post-independence, Ofori-Atta’s contribution to nation-building was immense. He served as the Minister of Education, where he fought for the expansion of secondary schools across rural Ghana, believing that an educated citizenry was the only way to protect democracy. Later, as Minister for Foreign Affairs during the Second Republic, he was respected globally for his integrity and his "soft power" diplomacy. He was a man who believed that Ghana should lead the continent not just through power, but through character.In his later years, Paa Willie became the "Grand Old Man" of Ghanaian politics. He was a devout Christian whose faith guided his political decisions, earning him the respect of both his allies and his rivals. He was a founding member of the United National Convention (UNC) and remained a fierce advocate for human rights until his passing in 1988. He is remembered as the politician who proved that you do not have to be ruthless to be effective—a true symbol of the "National Spirit"'
+                }
+            };
+
+
+
+
+
+            window.openLegModal = function (id) {
+                const modal = document.getElementById('leg-history-modal');
+                const body = document.getElementById('leg-modal-body');
+                const data = legMemberData[id];
+
+                if (data && modal && body) {
+                    body.innerHTML = `
+                <h2 style="color:#c9954f; margin-bottom:10px; font-family: sans-serif;">${data.name}</h2>
+                <h4 style="color:#888; font-weight:300; margin-bottom:20px; font-family: sans-serif;">${data.role}</h4>
+                <div style="width:50px; height:2px; background:#c9954f; margin-bottom:20px;"></div>
+                <p style="line-height:1.8; color:#ccc; margin-bottom:20px; font-size:1.05rem; font-family: sans-serif;">${data.history}</p>
+                <p style="font-size:0.75rem; color:#555; margin-top:30px; border-top: 1px solid #222; padding-top: 15px;">Source: Ghana Museums and Monuments Board</p>
+            `;
+                    modal.style.display = 'flex';
+                    document.body.style.overflow = 'hidden';
+                }
+            };
+
+            window.closeLegModal = function () {
+                const modal = document.getElementById('leg-history-modal');
+                if (modal) {
+                    modal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            };
+
+
+            window.addEventListener('click', (e) => {
+                const modal = document.getElementById('leg-history-modal');
+                if (e.target === modal) {
+                    closeLegModal();
+                }
+
+            });
+
+        });
+
+
+
+
+    </script>
+
+</body>
+
+</html>
